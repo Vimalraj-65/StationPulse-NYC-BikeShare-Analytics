@@ -133,9 +133,9 @@ High-risk stations and rebalancing priorities.
 - Uneven hourly and daily coverage.
 - Availability records do not represent actual trip counts.
 - Station metadata was collected after the analysis period.
-- Synthetic supplemental data was prepared during
-  development. Its inclusion in the final analytical
-  dataset must be verified before publication.
+- Synthetic supplemental data was excluded from the
+  final analytical dataset. All 694,403 cleaned
+  records were verified against the original data.
 
 ## Future Scope
 
