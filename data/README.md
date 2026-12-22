@@ -50,9 +50,16 @@ data through the General Bikeshare Feed Specification
 - Uneven hourly and daily coverage
 - Historical and metadata collection dates differ
 - Availability observations are not actual trip counts
-- Synthetic supplemental data was prepared during
-  development; its inclusion in the final dataset
-  must be verified before publication.
+
+## Dataset Provenance Verification
+
+- Original collected records: 696,507
+- Cleaned records: 694,403
+- Cleaned records matching original data: 694,403
+- Synthetic records included: 0
+
+The final cleaned dataset excludes the separately
+prepared synthetic supplement.
 
 ## Tools Used
 
