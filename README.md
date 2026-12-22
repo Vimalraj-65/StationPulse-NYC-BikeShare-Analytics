@@ -150,6 +150,15 @@ Developed as a data analytics portfolio project.
 Generative AI was used for learning support, code
 assistance, debugging and documentation.
 
+## Reproducing the Analysis
+
+- The original API collector and automation workflow
+  are documented in the [collection folder](collection/).
+- The Python notebook uses CSV inputs stored in Google Drive.
+- The SQL script requires the prepared station-status
+  and station-metadata CSV files.
+- Full historical datasets are not included in this repository.
+
 ## Conclusion
 
 StationPulse demonstrates an end-to-end analytics
